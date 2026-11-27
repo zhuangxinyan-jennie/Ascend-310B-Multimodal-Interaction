@@ -1,6 +1,8 @@
-# jichuang0713 — 熊大多模态互动项目
+# Ascend 310B Multimodal Interaction
 
-昇腾 310B 板端（看 + 听 + 动作）+ PC 端（Agent + 网页 + Unity + TTS）联调仓库。
+> Real-time multimodal interaction system on Ascend 310B, integrating streaming ASR, YOLOv8 visual perception, FPGA video, an LLM-driven digital-human agent, and Ascend C operator auto-tuning.
+
+基于昇腾 310B 的多模态实时交互系统：板端完成视觉、流式语音与 FPGA 视频处理，PC 端负责 Agent、网页、Unity 数字人与 TTS，并包含面向 Ascend C 算子的自动调优流程。
 
 **文档入口：**
 
@@ -21,8 +23,8 @@
 
 ```powershell
 git lfs install
-git clone git@github.com:zhuangxinyan-jennie/jichuang0713.git
-cd jichuang0713
+git clone git@github.com:zhuangxinyan-jennie/Ascend-310B-Multimodal-Interaction.git
+cd Ascend-310B-Multimodal-Interaction
 git lfs pull
 ```
 
@@ -102,7 +104,7 @@ git lfs pull
 ## 一分钟上手（仅 PC 开发）
 
 ```powershell
-cd jichuang0713
+cd Ascend-310B-Multimodal-Interaction
 copy bear_agent\config.example.py bear_agent\config.py
 # 编辑 config.py 填入百炼 API Key
 
